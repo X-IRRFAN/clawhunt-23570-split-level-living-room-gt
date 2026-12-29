@@ -1,0 +1,30 @@
+{
+  "blender_version": "5.3.0",
+  "tasks": {
+    "task_1_sliding_door": {
+      "start_y": -1.39,
+      "moved_120_y": -0.19,
+      "overtravel_clamped_y": -0.14,
+      "constraint_max_y": -0.14,
+      "passed": true
+    },
+    "task_2_geometry_nodes_reactivity": {
+      "floor_instances_before": 280,
+      "floor_instances_after_plus6_cols": 448,
+      "book_instances_density_025": 63,
+      "book_instances_density_072": 201,
+      "book_instances_density_095": 269,
+      "passed": true
+    },
+    "task_3_day_night_lighting": {
+      "day_active_lights": 5,
+      "day_total_energy": 260.0,
+      "day_avg_blue_channel": 0.748,
+      "night_active_lights": 5,
+      "night_total_energy": 487.0,
+      "night_avg_blue_channel": 0.468,
+      "passed": true
+    }
+  },
+  "all_passed": true
+}

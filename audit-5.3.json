@@ -1,0 +1,3877 @@
+{
+  "blender_version": "5.3.0",
+  "filepath": "scene.blend",
+  "unit_system": "METRIC",
+  "unit_scale": 1.0,
+  "render_engine": "CYCLES",
+  "view_transform": "AgX",
+  "collections": [
+    "01_Architecture",
+    "01b_Exterior_Courtyard",
+    "02_Hero_Furniture",
+    "03_GN_Decor_Greenery",
+    "04_Lighting_Cameras",
+    "Cameras",
+    "Collection",
+    "Lights_Day",
+    "Lights_Night"
+  ],
+  "object_count": 182,
+  "material_count": 29,
+  "total_live_modifiers": 175,
+  "total_live_constraints": 1,
+  "geometry_nodes_systems": [
+    {
+      "object": "Ext_Olive_Canopy_1",
+      "node_group": "NG_Courtyard_Foliage",
+      "inputs": [
+        {
+          "name": "Geometry",
+          "identifier": "Socket_0",
+          "socket_type": "NodeSocketGeometry"
+        },
+        {
+          "name": "Leaf_Size",
+          "identifier": "Socket_1",
+          "socket_type": "NodeSocketFloat"
+        }
+      ]
+    },
+    {
+      "object": "Ext_Olive_Canopy_2",
+      "node_group": "NG_Courtyard_Foliage",
+      "inputs": [
+        {
+          "name": "Geometry",
+          "identifier": "Socket_0",
+          "socket_type": "NodeSocketGeometry"
+        },
+        {
+          "name": "Leaf_Size",
+          "identifier": "Socket_1",
+          "socket_type": "NodeSocketFloat"
+        }
+      ]
+    },
+    {
+      "object": "Ext_Olive_Canopy_3",
+      "node_group": "NG_Courtyard_Foliage",
+      "inputs": [
+        {
+          "name": "Geometry",
+          "identifier": "Socket_0",
+          "socket_type": "NodeSocketGeometry"
+        },
+        {
+          "name": "Leaf_Size",
+          "identifier": "Socket_1",
+          "socket_type": "NodeSocketFloat"
+        }
+      ]
+    },
+    {
+      "object": "GN_Bookwall_Decor",
+      "node_group": "NG_Bookwall_Decor",
+      "inputs": [
+        {
+          "name": "Geometry",
+          "identifier": "Socket_0",
+          "socket_type": "NodeSocketGeometry"
+        },
+        {
+          "name": "Book_Density",
+          "identifier": "Socket_1",
+          "socket_type": "NodeSocketFloat"
+        },
+        {
+          "name": "Book_Height_Scale",
+          "identifier": "Socket_2",
+          "socket_type": "NodeSocketFloat"
+        },
+        {
+          "name": "Layout_Seed",
+          "identifier": "Socket_3",
+          "socket_type": "NodeSocketInt"
+        }
+      ]
+    },
+    {
+      "object": "GN_FiddleLeaf_Canopy",
+      "node_group": "NG_Fiddle_Leaf_Canopy",
+      "inputs": [
+        {
+          "name": "Geometry",
+          "identifier": "Socket_0",
+          "socket_type": "NodeSocketGeometry"
+        },
+        {
+          "name": "Leaf_Scale",
+          "identifier": "Socket_1",
+          "socket_type": "NodeSocketFloat"
+        },
+        {
+          "name": "Canopy_Seed",
+          "identifier": "Socket_2",
+          "socket_type": "NodeSocketInt"
+        }
+      ]
+    },
+    {
+      "object": "GN_Herringbone_Floor",
+      "node_group": "NG_Herringbone_Floor",
+      "inputs": [
+        {
+          "name": "Geometry",
+          "identifier": "Socket_0",
+          "socket_type": "NodeSocketGeometry"
+        },
+        {
+          "name": "Area_Width_X",
+          "identifier": "Socket_1",
+          "socket_type": "NodeSocketFloat"
+        },
+        {
+          "name": "Area_Depth_Y",
+          "identifier": "Socket_2",
+          "socket_type": "NodeSocketFloat"
+        },
+        {
+          "name": "Plank_Length",
+          "identifier": "Socket_3",
+          "socket_type": "NodeSocketFloat"
+        },
+        {
+          "name": "Plank_Width",
+          "identifier": "Socket_4",
+          "socket_type": "NodeSocketFloat"
+        },
+        {
+          "name": "Gap_Width",
+          "identifier": "Socket_5",
+          "socket_type": "NodeSocketFloat"
+        },
+        {
+          "name": "Grid_Cols_X",
+          "identifier": "Socket_6",
+          "socket_type": "NodeSocketInt"
+        },
+        {
+          "name": "Grid_Rows_Y",
+          "identifier": "Socket_7",
+          "socket_type": "NodeSocketInt"
+        }
+      ]
+    }
+  ],
+  "missing_external_images": [],
+  "negative_scale_objects": [],
+  "short_lens_cameras": [],
+  "qa_passed": true,
+  "objects": [
+    {
+      "name": "Arch_Balustrade_Channel_Left",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Balustrade_Glass_Left",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Balustrade_Handrail_Left",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Ceiling_Cove_LED",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Ceiling_OakBeams",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Array_Beams",
+          "type": "ARRAY"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Ceiling_Slab_East",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Ceiling_Slab_North",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Ceiling_Slab_South",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Ceiling_Slab_West",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_FeatureWall_WalnutSlats",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Array_WalnutSlats",
+          "type": "ARRAY"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Fireplace_EmberStrip",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Fireplace_FireboxBack",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Fireplace_FireboxFloor",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Fireplace_HearthPlinth",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Fireplace_Log_01",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Fireplace_Log_02",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Fireplace_Log_03",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Fireplace_MonolithSurround",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel_Stone",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Gallery_Riser_Plaster",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Kitchen_Soffit_Drop",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Patio_FixedFrame_L",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Patio_FixedGlass",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_PatioJamb_North",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_PatioJamb_South",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_PatioTrack_Bottom",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_PatioTrack_Top",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Raised_Gallery_Platform",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Skylight_Frame_North",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Skylight_Frame_South",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Skylight_Glass",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Stair_LED_01",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Stair_LED_02",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Stair_Riser_01",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Stair_Riser_02",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Stair_Tread_01",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Stair_Tread_02",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Subfloor_Lounge",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Wall_Bookwall_East",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Wall_Feature_South",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Wall_Kitchen_North",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Wall_West_Header",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Wall_West_PillarNorth",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Arch_Wall_West_PillarSouth",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Art_Brass_Frame",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Art_Plaster_Canvas",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Art_Relief_Arch_02",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Art_Relief_Disc_01",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Footrest_01",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Footrest_02",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Footrest_03",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_01_1",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_01_2",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_01_3",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_01_4",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_02_1",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_02_2",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_02_3",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_02_4",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_03_1",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_03_2",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_03_3",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Leg_03_4",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Seat_01",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Seat_02",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "BarStool_Seat_03",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Bookwall_Ceramic_Bowl_01",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Bookwall_Ceramic_Vase_02",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Bookwall_Oak_Shelves",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Array_Shelves",
+          "type": "ARRAY"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Bookwall_Oak_Uprights",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Array_Uprights",
+          "type": "ARRAY"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Cam_01_Hero_Living",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Cameras"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Cam_02_Reverse_Island_Bookwall",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Cameras"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Cam_03_Closeup_Sofa_Fireplace",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Cameras"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Cam_04_Structure_Overview",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Cameras"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Console_Sculpture_Vessel",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Arc_Floor_Lamp",
+      "type": "EMPTY",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Architecture_Root",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Coffee_Table",
+      "type": "EMPTY",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Decor_Root",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_FiddleLeaf_Plant",
+      "type": "EMPTY",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Fireplace_Assembly",
+      "type": "EMPTY",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Furniture_Root",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Kitchen_Gallery",
+      "type": "EMPTY",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Modular_Sofa",
+      "type": "EMPTY",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "CTRL_Sliding_Door",
+      "type": "EMPTY",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": [
+        {
+          "name": "Limit Location",
+          "type": "LIMIT_LOCATION"
+        }
+      ]
+    },
+    {
+      "name": "CTRL_SplitLevel_Stairs",
+      "type": "EMPTY",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Day_Hearth_WarmAccent",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Day"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Day_Kitchen_SoftFill",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Day"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Day_Skylight_Bounce",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Day"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Day_Sun_Key",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Day"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Day_Window_SkyFill",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Day"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Decor_Curtain_North",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Wave_Pleats",
+          "type": "WAVE"
+        },
+        {
+          "name": "Solidify_Cloth",
+          "type": "SOLIDIFY"
+        },
+        {
+          "name": "Subsurf_Cloth",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Decor_Curtain_South",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Wave_Pleats",
+          "type": "WAVE"
+        },
+        {
+          "name": "Solidify_Cloth",
+          "type": "SOLIDIFY"
+        },
+        {
+          "name": "Subsurf_Cloth",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Decor_Woven_Wool_Rug",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Solidify_Rug",
+          "type": "SOLIDIFY"
+        },
+        {
+          "name": "Subsurf_Rug",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Door_Sliding_Glass",
+      "type": "MESH",
+      "parent": "CTRL_Sliding_Door",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Door_Sliding_Handle",
+      "type": "MESH",
+      "parent": "CTRL_Sliding_Door",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Door_Sliding_Rail_Bot",
+      "type": "MESH",
+      "parent": "CTRL_Sliding_Door",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Door_Sliding_Rail_Top",
+      "type": "MESH",
+      "parent": "CTRL_Sliding_Door",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Door_Sliding_Stile_N",
+      "type": "MESH",
+      "parent": "CTRL_Sliding_Door",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Door_Sliding_Stile_S",
+      "type": "MESH",
+      "parent": "CTRL_Sliding_Door",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Cedar_Screen",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Array_ExtScreen",
+          "type": "ARRAY"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Courtyard_Wall",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Canopy_1",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "GN_Olive_Leaves",
+          "type": "NODES",
+          "node_group": "NG_Courtyard_Foliage",
+          "exposed_inputs": [
+            {
+              "name": "Geometry",
+              "identifier": "Socket_0",
+              "socket_type": "NodeSocketGeometry"
+            },
+            {
+              "name": "Leaf_Size",
+              "identifier": "Socket_1",
+              "socket_type": "NodeSocketFloat"
+            }
+          ]
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Canopy_2",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "GN_Olive_Leaves",
+          "type": "NODES",
+          "node_group": "NG_Courtyard_Foliage",
+          "exposed_inputs": [
+            {
+              "name": "Geometry",
+              "identifier": "Socket_0",
+              "socket_type": "NodeSocketGeometry"
+            },
+            {
+              "name": "Leaf_Size",
+              "identifier": "Socket_1",
+              "socket_type": "NodeSocketFloat"
+            }
+          ]
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Canopy_3",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "GN_Olive_Leaves",
+          "type": "NODES",
+          "node_group": "NG_Courtyard_Foliage",
+          "exposed_inputs": [
+            {
+              "name": "Geometry",
+              "identifier": "Socket_0",
+              "socket_type": "NodeSocketGeometry"
+            },
+            {
+              "name": "Leaf_Size",
+              "identifier": "Socket_1",
+              "socket_type": "NodeSocketFloat"
+            }
+          ]
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Trunk_1a",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Trunk_1b",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Trunk_2a",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Trunk_2b",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Trunk_3a",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Olive_Trunk_3b",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Planter_Trough",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Ext_Terrace_Deck",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01b_Exterior_Courtyard"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "GN_Bookwall_Decor",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "GN_Bookwall_Scatter",
+          "type": "NODES",
+          "node_group": "NG_Bookwall_Decor",
+          "exposed_inputs": [
+            {
+              "name": "Geometry",
+              "identifier": "Socket_0",
+              "socket_type": "NodeSocketGeometry"
+            },
+            {
+              "name": "Book_Density",
+              "identifier": "Socket_1",
+              "socket_type": "NodeSocketFloat"
+            },
+            {
+              "name": "Book_Height_Scale",
+              "identifier": "Socket_2",
+              "socket_type": "NodeSocketFloat"
+            },
+            {
+              "name": "Layout_Seed",
+              "identifier": "Socket_3",
+              "socket_type": "NodeSocketInt"
+            }
+          ]
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "GN_FiddleLeaf_Canopy",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "GN_Fiddle_Leaves",
+          "type": "NODES",
+          "node_group": "NG_Fiddle_Leaf_Canopy",
+          "exposed_inputs": [
+            {
+              "name": "Geometry",
+              "identifier": "Socket_0",
+              "socket_type": "NodeSocketGeometry"
+            },
+            {
+              "name": "Leaf_Scale",
+              "identifier": "Socket_1",
+              "socket_type": "NodeSocketFloat"
+            },
+            {
+              "name": "Canopy_Seed",
+              "identifier": "Socket_2",
+              "socket_type": "NodeSocketInt"
+            }
+          ]
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "GN_Herringbone_Floor",
+      "type": "MESH",
+      "parent": "CTRL_Architecture_Root",
+      "collections": [
+        "01_Architecture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "GN_Herringbone_Floor",
+          "type": "NODES",
+          "node_group": "NG_Herringbone_Floor",
+          "exposed_inputs": [
+            {
+              "name": "Geometry",
+              "identifier": "Socket_0",
+              "socket_type": "NodeSocketGeometry"
+            },
+            {
+              "name": "Area_Width_X",
+              "identifier": "Socket_1",
+              "socket_type": "NodeSocketFloat"
+            },
+            {
+              "name": "Area_Depth_Y",
+              "identifier": "Socket_2",
+              "socket_type": "NodeSocketFloat"
+            },
+            {
+              "name": "Plank_Length",
+              "identifier": "Socket_3",
+              "socket_type": "NodeSocketFloat"
+            },
+            {
+              "name": "Plank_Width",
+              "identifier": "Socket_4",
+              "socket_type": "NodeSocketFloat"
+            },
+            {
+              "name": "Gap_Width",
+              "identifier": "Socket_5",
+              "socket_type": "NodeSocketFloat"
+            },
+            {
+              "name": "Grid_Cols_X",
+              "identifier": "Socket_6",
+              "socket_type": "NodeSocketInt"
+            },
+            {
+              "name": "Grid_Rows_Y",
+              "identifier": "Socket_7",
+              "socket_type": "NodeSocketInt"
+            }
+          ]
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Back_CounterTop",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Backsplash_Stone",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Cab_BaseCenter",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Cab_TallLeft",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Cab_TallRight",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Cab_UpperCenter",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Faucet_Spout",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Faucet_Stem",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Island_Core",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Island_CounterTop",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Island_FlutedSlats",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Array_IslandSlats",
+          "type": "ARRAY"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Island_Waterfall_L",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Island_Waterfall_R",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Pendant_BrassBar",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Pendant_Diffuser",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Pendant_Rod_L",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_Pendant_Rod_R",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Kitchen_UnderCab_LED",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Lamp_Brass_ArcStem",
+      "type": "CURVE",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Lamp_Brass_DomeShade",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Solidify_Shade",
+          "type": "SOLIDIFY"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Lamp_Marble_Base",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Lamp_Warm_Bulb",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Media_Console_Carcass",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Media_Console_SlattedFront",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Array_ConsoleSlats",
+          "type": "ARRAY"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Media_OLED_Bezel",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Media_OLED_Screen",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Night_ArcLamp_Spot",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Night"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Night_Cove_Wash",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Night"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Night_Fireplace_Glow",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Night"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Night_Island_Pendant",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Night"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Night_Moon_WindowRim",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Lights_Night"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Plant_Pot_Rim",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Plant_Soil_Mound",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Plant_Terracotta_Pot",
+      "type": "MESH",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Plant_Trunk_Branch_01",
+      "type": "CURVE",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Plant_Trunk_Branch_02",
+      "type": "CURVE",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Plant_Trunk_Branch_03",
+      "type": "CURVE",
+      "parent": "CTRL_Decor_Root",
+      "collections": [
+        "03_GN_Decor_Greenery"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Armrest_Left",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Armrest_Right",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_BackCushion_01",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_BackCushion_02",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_BackCushion_03",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_BackFrame",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Base_Chaise",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Base_Main",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Foot_01",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Foot_02",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Foot_03",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Foot_04",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Foot_05",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Foot_06",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Foot_07",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Pillow_Olive_02",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Pillow_Olive_04",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Pillow_Terra_01",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_Pillow_Terra_03",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_SeatCushion_01",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_SeatCushion_02",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Sofa_SeatCushion_03",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Table_ArtBook_Bottom",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Table_ArtBook_Top",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Table_Brass_Tray",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Table_Ceramic_Cup",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Table_Ceramic_Vase",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Table_Marble_Top",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        },
+        {
+          "name": "Subsurf",
+          "type": "SUBSURF"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Table_Pedestal_Left",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    },
+    {
+      "name": "Table_Pedestal_Right",
+      "type": "MESH",
+      "parent": "CTRL_Furniture_Root",
+      "collections": [
+        "02_Hero_Furniture"
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        {
+          "name": "Bevel",
+          "type": "BEVEL"
+        }
+      ],
+      "constraints": []
+    }
+  ]
+}
